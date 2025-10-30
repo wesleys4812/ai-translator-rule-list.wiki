@@ -33,3 +33,12 @@ here are the commands
 
 
 License 
+Creative Commons Attribution–NonCommercial 4.0 International (CC BY-NC 4.0)
+
+You may copy, redistribute, remix, transform, and build upon this work for non-commercial purposes only,
+provided that appropriate credit is given to the creator.
+
+Full license text:
+https://creativecommons.org/licenses/by-nc/4.0/
+
+© wesleys4812
